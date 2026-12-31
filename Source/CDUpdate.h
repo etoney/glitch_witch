@@ -194,7 +194,7 @@ private:
 
 //==============================================================================
 // The lamp on the Castle Danger plate. Invisible until an update is found.
-// Place it over the "WE MAKE MUSIC" line of the plate; it covers that line when shown.
+// Place it over the "LET'S MAKE MUSIC" line of the plate; it covers that line when shown.
 class Badge : public juce::Component, private juce::Timer
 {
 public:
